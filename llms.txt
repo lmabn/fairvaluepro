@@ -38,5 +38,5 @@ Acht Lernmodule für Fundamentalanleger — Grundlagen bis eigene Strategie.
 
 ## Community
 
-- [Community](https://gobetter.trade/community.html): Vorlagen und Bewertungen von Autoren mit allen Annahmen — zum Übernehmen und mit eigenen Daten nachrechnen. Für alle lesbar; Autoren wählt GO:BETTER aus.
+- [Community](https://gobetter.trade/community.html): Autoren veröffentlichen Bewertungen und Vorlagen mit allen Annahmen und teilen den Link mit ihrem Publikum. Nutzer übernehmen sie und rechnen mit eigenen Daten nach. Für alle lesbar; Autoren wählt GO:BETTER aus.
 - [YouTube](https://www.youtube.com/@gobetter-trade): Erklärvideos zu Aktienbewertung und den Werkzeugen.
