@@ -609,15 +609,35 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
 @media (max-width:999px){.vorig .vorig__r{margin-left:0;flex-basis:100%;margin-top:4px}}
 .voices.voices--split::before{grid-row:1}
 @media (max-width:640px){.tc--c{padding:30px 22px 22px;gap:18px}}
-/* 15.11.: Verkaufsprüfung wie in der App */
-.vp__s{margin:0;font-size:12px;color:var(--mu)}
-.vp__t{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.2fr);font-size:13px;border-top:1px solid var(--bd)}
-.vp__t>span{padding:8px 8px 8px 0;border-bottom:1px solid var(--bd)}
-.vp__t>span:nth-child(-n+3){font-size:11px;color:var(--mu);padding-block:6px}
-.vp__t .m{font-family:var(--mono);font-feature-settings:"tnum" 1;white-space:nowrap}
-.vp__t em{font-style:normal;font-size:11px;display:block}
-.vp__q{display:flex;flex-direction:column;gap:4px;font-size:13px}
-.vp__q b{font-weight:500}.vp__q small{color:var(--mu);font-size:12px}
+/* 01.12.2026 (Export Nr. 152): Investment Planner · Bild rechts als Prüfliste (Nachkauf) */
+.nk{padding:24px 20px;gap:28px}
+.nk__h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.nk__h b{font:400 clamp(22px,2.4vw,28px)/1 var(--mono);font-feature-settings:"tnum" 1,"zero" 1;letter-spacing:-.02em;white-space:nowrap}
+.nk__b{position:relative;padding:22px 0 22px}
+.nk__tr{position:relative;height:22px}
+.nk__tr::before{content:"";position:absolute;left:0;right:0;top:11px;height:1px;background:var(--bd)}
+.nk__z{position:absolute;left:0;top:6px;height:11px;background:var(--sf2);border-radius:2px}
+.nk__p{position:absolute;top:11.5px;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:var(--tx)}
+.nk__t{position:absolute;top:0;bottom:0;width:1px;margin-left:-.5px;background:var(--tx)}
+.nk__fw{position:absolute;top:0;font-size:13px;line-height:1;white-space:nowrap;color:var(--mu)}
+.nk__fw b{font:400 13px/1 var(--mono);color:var(--tx);margin-left:4px}
+.nk__zl{position:absolute;left:0;bottom:0}
+.nk__l{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
+.nk__l li{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:14px;row-gap:4px;align-items:center;padding:18px 0;border-top:1px solid var(--bd);font-size:18px;line-height:1.3}
+.nk__l li>span{font-weight:500;letter-spacing:-.01em}
+.nk__l em{grid-column:2;font-style:normal;font-size:15px;color:var(--mu)}
+.nk__i{grid-row:1/span 2;width:28px;height:28px;flex:none;fill:none;stroke:var(--tx);stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round}
+.nk__i--a{display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--td-t);color:#fff;font:600 16px/1 var(--sans);font-style:normal;stroke:none}
+.nk__c{grid-column:2;font-size:13px;color:var(--mu);margin-top:2px}
+@media (max-width:599px){.nk__h .lab{letter-spacing:.04em;white-space:nowrap}.nk__h b{font-size:20px}}
+@media (min-width:600px){
+  .nk{padding:32px 32px 28px;gap:36px}
+  .nk__l li{grid-template-columns:28px minmax(0,1fr) auto;font-size:20px;padding:24px 0}
+  .nk__l em{grid-column:3;font-size:16px;text-align:right}
+  .nk__i{grid-row:1}
+  .nk__c{grid-column:2/-1}
+}
+@media (min-width:1000px){.nk{padding:40px 36px 32px;gap:44px}.nk__l li{padding:30px 0}}
 @media (max-width:599px){.win__bar{gap:14px;padding:0 14px}.win__bar>.wm{display:none}.wtabs{gap:14px;font-size:12px}}
 .rows span:last-child{white-space:nowrap}
 .scg b{white-space:nowrap}
@@ -974,21 +994,25 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
     <article class="tool" id="ip" style="--c:var(--td)">
       <div class="tool__txt">
         <span class="lab"><i class="dot" style="background:var(--td)"></i>Investment Planner</span>
-        <h3>Entscheide nach Regeln, nicht nach Laune.</h3>
-        <p>Vom Kandidaten bis zum Verkauf. Im Screener filterst du Aktien, ETFs und Fonds. Im Planner beobachtest du Werte, legst deinen Einstiegsplan fest und nimmst deine Verkaufsprüfung vor, mit den Zahlen aus deinem Tracker.</p>
-        <ul class="ticks"><li>Screener: Aktien, ETFs und Fonds nach Land, Branche und Größe filtern</li><li>Einstiegsplan in Tranchen, Verkaufsprüfung vor jedem Verkauf</li><li>Rebalancing und Stresstest auf deinem echten Bestand</li><li>Zehn Module, alle mit deinen Daten verbunden</li></ul>
+        <h3>Entscheide nach Regeln.<br>Und prüf dich selbst.</h3>
+        <p>Vom Kandidaten bis zum Nachkauf. Im Screener filterst du Aktien, ETFs und Fonds. Im Planner beobachtest du Werte mit deinem Fairen Wert aus Fair Value Pro und legst deinen Einstiegsplan fest. Im Trade Journal hältst du fest, warum du kaufst, und siehst später, ob deine Gründe getragen haben.</p>
+        <ul class="ticks"><li>Screener: Aktien, ETFs und Fonds nach Land, Branche und Größe filtern</li><li>Einstiegsplan in Tranchen, ab deiner Kaufschwelle aus Fair Value Pro</li><li>Trade Journal: Begründung festhalten, KI-Hinweise auf mögliche Denkfehler, Rückblick</li><li>Rebalancing und Stresstest auf deinem echten Bestand</li></ul>
         <a class="lnk" href="investment-planner.html">Investment Planner ansehen <span aria-hidden="true">→</span></a>
       </div>
       <div class="tool__ui" aria-hidden="true">
-        <div class="card vp"><div class="card__h"><span class="lab">Verkaufsprüfung · Nordwerk SE</span><span class="lab">NWK</span></div>
-          <p class="vp__s">Einstieg 12.03.2025 · 35 Stück · alle Werte in EUR</p>
-          <div class="vp__t"><span class="vp__k">Damals und heute</span><span>Beim Einstieg</span><span>Heute</span>
-            <span>Kurs</span><span class="m">240,35 €</span><span class="m">301,40 € <em class="pos">▲ +25,4 %</em></span>
-            <span>Fairer Wert</span><span class="m">268,00 €</span><span class="m">255,00 €</span>
-            <span>Abstand zum Fairen Wert</span><span class="m">+10,3 %</span><span class="m">−18,2 %</span></div>
-          <div class="vp__q"><b>Ist der notierte Falsifikationsgrund eingetreten?</b><span>○ Ja &nbsp; ● Nein &nbsp; ○ Unklar</span><small>Notiert: „Auftragseingang fällt zwei Quartale in Folge“</small></div>
+        <div class="card nk">
+          <div class="nk__h"><span class="lab">Nachkauf · Nordwerk SE</span><b>204,00 €</b></div>
+          <div class="nk__b">
+            <span class="nk__fw" style="right:11.76%">Fairer Wert <b>255,00 €</b></span>
+            <div class="nk__tr"><i class="nk__z" style="width:43.24%"></i><i class="nk__p" style="left:28.24%"></i><i class="nk__t" style="left:88.24%"></i></div>
+            <span class="lab nk__zl">Kaufzone</span>
+          </div>
+          <ul class="nk__l">
+            <li><svg class="nk__i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Unter deinem Fairen Wert</span><em>20 %</em></li>
+            <li><svg class="nk__i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>In deinem Plan</span><em>Tranche 2 von 3</em></li>
+            <li class="nk__on"><i class="nk__i nk__i--a">!</i><span>Begründung prüfen</span><em>2 Hinweise auf mögliche Denkfehler</em><small class="nk__c">Ankereffekt · Bestätigungsfehler</small></li>
+          </ul>
         </div>
-        <div class="tiles"><div class="tile"><span class="lab">Cash-Quote</span><span class="v">1,7 %</span><span class="n">Korridor 5–10 %</span></div><div class="tile"><span class="lab">Stresstest · Größter Sektor −30 %</span><span class="v">11,0 %</span><span class="n">des Depots · Verlust 11.622 €</span></div></div>
       </div>
     </article>
   </div>
@@ -1000,7 +1024,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
     <div class="head self2__h"><span class="lab">Selbstbestimmt anlegen</span><h2 class="h2">Selbst anlegen. Selbst verstehen.</h2><p class="lead">Wer selbst anlegt, will wissen, was er besitzt und warum. GO:BETTER macht Bewertungen, Positionen und Entwicklungen nachvollziehbar, damit jede Entscheidung auf einer Grundlage steht, die du selbst prüfen kannst.</p></div>
     <div class="ben">
       <div><i>01</i><b>Unternehmen selbst beurteilen</b><span>Vier Verfahren, alle Annahmen offen und einstellbar. Kein Signal, keine Blackbox.</span></div>
-      <div><i>02</i><b>Ein Wert, überall derselbe</b><span>Den Fairen Wert, den du berechnest, siehst du im Tracker neben deiner Position und im Planner bei der Verkaufsprüfung.</span></div>
+      <div><i>02</i><b>Ein Wert, überall derselbe</b><span>Den Fairen Wert, den du berechnest, siehst du im Tracker neben deiner Position und im Planner in Watchlist und Positionsgröße.</span></div>
       <div><i>03</i><b>Verstehen, was man besitzt</b><span>Jede Position mit Einstand, Anteil, Entwicklung und Fairem Wert.</span></div>
       <div><i>04</i><b>Entscheidungen begründen</b><span>Markt, Bewertung und eigene Begründung an einem Ort, nachvollziehbar auch später.</span></div>
       <div><i>05</i><b>Kosten im Blick</b><span>Was Anlegen kostet, bleibt sichtbar. Ein Faktor der eigenen Rendite unter mehreren.</span></div>
