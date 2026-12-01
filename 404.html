@@ -16,9 +16,8 @@ permalink: /404.html
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/tokens.css">
 <link rel="stylesheet" href="/web.css">
-<link rel="stylesheet" href="/gb-shell.css">
-<link rel="stylesheet" href="/assets/nav-shell.css">
 <link rel="stylesheet" href="/site-nav.css">
+<link rel="stylesheet" href="/site-foot.css">
 <title>Seite nicht gefunden · GO:BETTER</title>
 <style>
   main.not-found {
@@ -72,19 +71,7 @@ permalink: /404.html
   </div>
 </main>
 
-<!-- FOOTER · GO:BETTER Shell -->
-
-
-<script src="/gb-shell.js" defer></script>
-<script src="/assets/nav-shell.js" defer></script>
-
-<footer class="site-foot">
-  <div class="site-foot__in">
-    <div class="site-foot__bar" aria-hidden="true"><i style="background:#2EE59D"></i><i style="background:#F0B42A"></i><i style="background:#5B8CFF"></i></div>
-    <nav class="site-foot__links" aria-label="Footer"><a href="/partner.html">Für Partner</a><a href="https://app.gobetter.trade/kuendigen">Verträge hier kündigen</a><a href="https://app.gobetter.trade/widerrufen">Vertrag widerrufen</a><a href="/agb.html">AGB</a><a href="/datenschutz.html">Datenschutz</a><a href="/impressum.html">Impressum</a></nav>
-    <p class="site-foot__note"><span class="site-foot__strong">Keine Anlageberatung. Alle Ergebnisse beruhen auf deinen eigenen Annahmen.</span> · Bildmotive KI-generiert.<br>✱ Preise verstehen sich als Endpreise · Gemäß § 19 UStG (Kleinunternehmerregelung) wird keine Umsatzsteuer ausgewiesen.</p>
-  </div>
-</footer>
+{% include site-foot.html root="/" %}
 
 </body>
 </html>

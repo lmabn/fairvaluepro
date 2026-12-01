@@ -10,3 +10,10 @@ exclude:
   - .pr-assets/
   # Internes Dokument, nicht öffentlich.
   - styleguide.html
+  # Alte Shell-Dateien — nach #454 (404 auf gemeinsamen Kopf) und 01.12.2026
+  # (404 auf gemeinsamen Fuß) werden sie nur noch von styleguide.html gebraucht,
+  # die selbst nicht veröffentlicht ist. Dateien bleiben im Repo.
+  - gb-shell.css
+  - gb-shell.js
+  - assets/nav-shell.css
+  - assets/nav-shell.js
