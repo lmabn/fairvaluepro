@@ -13,8 +13,8 @@
 .gbn__in{max-width:1280px;margin:0 auto;height:var(--gbn-h);display:flex;align-items:center;gap:28px;
   padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 @media (min-width:1100px){.gbn__in{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px))}}
-/* 27.11.2026 · Export Nr. 145 (Launch Plan 7.21): Kopf über die volle Breite,
-   max-width 1920px, 32px Rand. Greift ab 1280px und überschreibt die 1100er-Regel. */
+/* Kopf über die volle Breite, max-width 1920px, 32px Rand. Greift ab 1280px
+   und überschreibt die 1100er-Regel. */
 @media (min-width:1280px){.gbn__in{max-width:1920px;padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}}
 .gbn a{text-decoration:none;color:inherit}
 .gbn__wm{display:inline-flex;align-items:center;flex:none;color:inherit}
@@ -88,17 +88,17 @@ html.gbn-open{overflow:hidden}
 .gbn-m__sec{display:flex;flex-direction:column;padding-top:16px}
 .gbn-m__cta{margin-top:24px;display:flex;align-items:center;justify-content:center;height:52px;border-radius:4px;background:#111317;color:#F7F8FA!important;font-weight:500}
 @media (prefers-reduced-motion:reduce){.gbn,.gbn *,.gbn-m *{transition:none!important}}
-/* 15.11.: Knopf im Menü mobil kleiner; am Handy nur im aufgeklappten Menü */
+/* Knopf im Menü mobil kleiner; am Handy nur im aufgeklappten Menü */
 @media (max-width:959px){.gbn__btn{height:34px;padding:0 12px;font-size:13px}}
 @media (max-width:599px){.gbn__btn{display:none}.gbn__burger{margin-left:auto}}
-/* 15.11.: Menüpunkte brechen nicht um; zwischen 960 und 1199 px engere Abstände */
+/* Menüpunkte brechen nicht um; zwischen 960 und 1199 px engere Abstände */
 .gbn__links>a,.gbn__dd>a,.gbn__r>a{white-space:nowrap}
 @media (min-width:960px) and (max-width:1199px){.gbn__in{gap:18px}.gbn__links{gap:18px}.gbn__r{gap:14px}}
 @media (min-width:960px) and (max-width:1099px){.gbn{font-size:13px}.gbn__in{gap:12px}.gbn__links{gap:14px}.gbn__r{gap:12px}.gbn__btn{height:36px;padding:0 12px;font-size:13px}.gbn__links>a,.gbn__dd>a{gap:6px}}
-/* 25.11.: Wortmarke (Logo B, Nr. 117) auf allen Breiten 18 px — SVG-Höhe; die SVG sitzt 1 px tiefer als mittig, damit die Buchstaben-Mitte auf der Nav-Mitte liegt und der Datenpunkt sichtbar unter die Grundlinie reicht */
+/* Wortmarke auf allen Breiten 18 px — SVG-Höhe; die SVG sitzt 1 px tiefer als mittig, damit die Buchstaben-Mitte auf der Nav-Mitte liegt und der Datenpunkt sichtbar unter die Grundlinie reicht */
 
 /* ───────────────────────────────────────────────────────────────────────────
-   Mobilmenü folgt dem Zustand der Kopfzeile (Ludmila 15.11.2026)
+   Mobilmenü folgt dem Zustand der Kopfzeile
    Beim Öffnen setzt site-nav.js auf <html> die Klasse .gbn-open-dark, wenn
    die Kopfzeile in diesem Moment dunkel ist. Zustand bleibt bis zum Schließen.
    Über hellen Abschnitten (ohne .gbn-open-dark) gilt unverändert die

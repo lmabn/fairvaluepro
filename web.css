@@ -44,7 +44,7 @@
   :root { --web-section-home: 96px; --web-section-product: 80px; --web-gutter: 20px; --web-hero-home: 640px; }
 }
 
-/* ---------- Schaltflächen · Website (WEBSITE.md §9, Design v3) ----------
+/* ---------- Schaltflächen · Website ----------
  * Präfix gb- vermeidet Kollisionen mit Alt-Klassen (.btn, .btn-neon,
  * .btn-outline) aus style.css. Dunkler Grund ist Standard; helle und
  * farbige Abschnitte setzen data-ground="light" bzw. "color" am Abschnitt.

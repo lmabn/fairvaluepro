@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Audit: Keine Design-System-Kommentare im veröffentlichten HTML (Ludmila 20.11.2026).
+# Audit: Keine Design-System-Kommentare im veröffentlichten HTML.
 # Fängt Kommentare wie <!-- @dsCard ... --> oder <!-- @dsPage ... -->, die aus dem
 # Export des Design Systems stammen und nicht an Besucher ausgeliefert werden sollen.
 #
