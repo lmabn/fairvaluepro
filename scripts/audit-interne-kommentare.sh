@@ -66,11 +66,26 @@ HTML_COMMENT = re.compile(r'<!--(.*?)-->', re.DOTALL)
 BLOCK_COMMENT = re.compile(r'/\*(.*?)\*/', re.DOTALL)
 LINE_COMMENT = re.compile(r'//([^\n]*)')
 
+STYLE_BLOCK = re.compile(r'<style[^>]*>(.*?)</style>', re.DOTALL | re.IGNORECASE)
+SCRIPT_BLOCK = re.compile(r'<script[^>]*>(.*?)</script>', re.DOTALL | re.IGNORECASE)
+
 def comment_spans(text, ext):
     spans = []  # (start, end)
     if ext == '.html':
         for m in HTML_COMMENT.finditer(text):
             spans.append((m.start(1), m.end(1)))
+        # eingebettete <style>-Blöcke nach /* */ absuchen
+        for sb in STYLE_BLOCK.finditer(text):
+            inner = text[sb.start(1):sb.end(1)]
+            for m in BLOCK_COMMENT.finditer(inner):
+                spans.append((sb.start(1) + m.start(1), sb.start(1) + m.end(1)))
+        # eingebettete <script>-Blöcke nach /* */ und // absuchen
+        for sb in SCRIPT_BLOCK.finditer(text):
+            inner = text[sb.start(1):sb.end(1)]
+            for m in BLOCK_COMMENT.finditer(inner):
+                spans.append((sb.start(1) + m.start(1), sb.start(1) + m.end(1)))
+            for m in LINE_COMMENT.finditer(inner):
+                spans.append((sb.start(1) + m.start(1), sb.start(1) + m.end(1)))
     if ext in ('.css', '.js'):
         for m in BLOCK_COMMENT.finditer(text):
             spans.append((m.start(1), m.end(1)))
