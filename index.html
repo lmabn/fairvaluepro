@@ -1,10 +1,10 @@
 ---
 nav_dark_initial: true
 ---
-<!-- Entwurf 3 · 11.11.2026: Startseite aus dem fertigen App-Design abgeleitet.
+<!-- Startseite aus dem fertigen App-Design abgeleitet.
      Idee: Die Website zeigt die App in groß. Gleicher heller Grund (#F7F8FA), weiße Flächen mit 1-px-Rand, Radius 4,
      Geist + Geist Mono, Produktpunkte und Unterstrich in Produktfarbe wie die App-Navigation, Zahlen in Mono.
-     Keine Illustrationen: das Produkt ist das Motiv. Preise nur als Verweis, Ausnahme 0,35 % mit Sternchen (4.18 a). -->
+     Keine Illustrationen: das Produkt ist das Motiv. Preise nur als Verweis, Ausnahme 0,35 % mit Sternchen. -->
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -67,7 +67,7 @@ a{color:inherit}
 /* Navigation · wie die App-Kopfzeile */
 .nav{position:sticky;top:0;z-index:30;background:rgba(247,248,250,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
 .nav__in{display:flex;align-items:center;height:var(--nav-h);gap:28px}
-/* 25.11. Logo B (Nr. 117) — Wortmarke als eingebettetes SVG mit currentColor */
+/* Wortmarke als eingebettetes SVG mit currentColor */
 .wm{display:inline-flex;align-items:center;flex:none;color:inherit;text-decoration:none}
 .wm svg{display:block;height:18px;width:auto;transform:translateY(1px)}
 .nav__sep{width:1px;height:20px;background:var(--bd);flex:none}
@@ -572,12 +572,12 @@ html[data-hero="m"] .kv--hero[data-kv="c"]::before{background:linear-gradient(90
 
 /* Handy */
 main{overflow-x:clip}
-/* 27.11.2026: Statusleisten-Entscheidung endgültig.
-   body dauerhaft #070C10. Die hellen Abschnitte NACH dem Startbild sitzen in
-   einem eigenen Wrapper .homewrap (öffnet direkt nach </section.kv--hero>,
-   schließt direkt vor </main>) — main selbst bleibt ohne Hintergrund, damit
-   Safari am iPhone über dem Startbild keine helle Fläche sampelt.
-   Dunkler Kopf bekommt den Verlauf von #070C10 oben ins Glas unten. */
+/* Statusleisten-Entscheidung: body dauerhaft #070C10. Die hellen Abschnitte
+   NACH dem Startbild sitzen in einem eigenen Wrapper .homewrap (öffnet direkt
+   nach </section.kv--hero>, schließt direkt vor </main>) — main selbst bleibt
+   ohne Hintergrund, damit Safari am iPhone über dem Startbild keine helle
+   Fläche sampelt. Dunkler Kopf bekommt den Verlauf von #070C10 oben ins Glas
+   unten. */
 body{background:#070C10}
 .homewrap{background:#F7F8FA}
 /* Verlauf im dunklen Kopf nur auf der Startseite und nur wenn das Burger-Menü
@@ -609,7 +609,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
 @media (max-width:999px){.vorig .vorig__r{margin-left:0;flex-basis:100%;margin-top:4px}}
 .voices.voices--split::before{grid-row:1}
 @media (max-width:640px){.tc--c{padding:30px 22px 22px;gap:18px}}
-/* 01.12.2026 (Export Nr. 152): Investment Planner · Bild rechts als Prüfliste (Nachkauf) */
+/* Investment Planner · Bild rechts als Prüfliste (Nachkauf) */
 .nk{padding:24px 20px;gap:28px}
 .nk__h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .nk__h b{font:400 clamp(22px,2.4vw,28px)/1 var(--mono);font-feature-settings:"tnum" 1,"zero" 1;letter-spacing:-.02em;white-space:nowrap}
@@ -653,7 +653,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
 .modsel svg{width:16px;height:16px;flex:none}
 .modsel i{margin-left:auto;font-style:normal;color:var(--mu)}
 }
-/* 23.11.2026 (Export Nr. 84): Investment Planner zeigt das Modul „Screener" (zehn Module) */
+/* Investment Planner zeigt das Modul „Screener" */
 .scf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px}
 .scf span{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border:1px solid var(--bd);border-radius:4px;background:var(--sf);color:var(--tx);white-space:nowrap}
 .scf small{font-size:12px;color:var(--mu)}
@@ -667,7 +667,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
 .sct th.r{font-family:var(--mono)}
 .sct .a{text-align:right;padding-right:0}
 .sct .a span{display:inline-flex;align-items:center;height:28px;padding:0 10px;border:1px solid var(--bd2);border-radius:4px;font-size:12px;font-weight:500;margin-left:6px}
-/* 23.11.2026 (Export Nr. 84): Tablet hochkant (720 bis 899 px): Modulwahl als Auswahlfeld wie am Handy statt der langen Liste */
+/* Tablet hochkant (720 bis 899 px): Modulwahl als Auswahlfeld wie am Handy statt der langen Liste */
 @media (min-width:720px) and (max-width:899px){
 .mods{display:none}
 .modsel{display:flex;flex-direction:column;gap:6px;font-size:14px;max-width:360px}
@@ -677,7 +677,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
 .modsel i{margin-left:auto;font-style:normal;color:var(--mu)}
 }
 @media (max-width:1099px){.sct th:nth-child(2),.sct td:nth-child(2),.sct th:nth-child(4),.sct td:nth-child(4),.sct th:nth-child(5),.sct td:nth-child(5){display:none}}
-/* 15.11.: Hero 720 bis 1099 px: Bild oben ganz sichtbar, Text darunter */
+/* Hero 720 bis 1099 px: Bild oben ganz sichtbar, Text darunter */
 @media (min-width:720px) and (max-width:1099px){
 .kv--hero[data-kv="c"]{background-image:linear-gradient(180deg,rgba(7,12,16,0) 0,rgba(7,12,16,0) calc(56.28vw * .55),#070C10 calc(56.28vw * .98)),var(--hero-img);background-size:100% 100%,100% auto;background-position:0 0,0 0;background-repeat:no-repeat;min-height:calc(56.28vw + 460px);align-items:flex-end}
 .kv--hero[data-kv="c"]::before{background:linear-gradient(180deg,rgba(7,12,16,.45) 0,rgba(7,12,16,0) 120px)}
@@ -685,16 +685,16 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
 .kvh h1{font-size:clamp(48px,7.4vw,68px)}
 }
 @media (min-width:1100px) and (max-width:1359px){.kvh h1{font-size:clamp(64px,5.8vw,80px)}}
-/* 15.11.: Hero ab 1100 px: Textblock tiefer, etwa auf Höhe der Frau */
+/* Hero ab 1100 px: Textblock tiefer, etwa auf Höhe der Frau */
 @media (min-width:1100px){.kv--hero{align-items:center}.kv--hero .wrap{padding-top:calc(var(--nav-h) + 40px);padding-bottom:80px}}
-/* 15.11.: App-Fenster ab 720 px mit fester Höhe: alle Ansichten liegen übereinander, sichtbar ist nur die gewählte */
+/* App-Fenster ab 720 px mit fester Höhe: alle Ansichten liegen übereinander, sichtbar ist nur die gewählte */
 @media (min-width:720px){
 .win{display:grid;grid-template-columns:minmax(0,1fr)}
 .win>.win__bar{grid-area:1/1}
 .win>.view{grid-area:2/1;display:flex;visibility:hidden;pointer-events:none}
 .win>.view.is-on{visibility:visible;pointer-events:auto}
 }
-/* 15.11. (Nr. 43): App-Fenster am Handy: kompakte Fassung, alle drei Ansichten gleich hoch und übereinander, Wechsel von selbst */
+/* App-Fenster am Handy: kompakte Fassung, alle drei Ansichten gleich hoch und übereinander, Wechsel von selbst */
 .m-only{display:none}
 @media (max-width:719px){
 .d-only{display:none!important}
@@ -711,10 +711,10 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
 .view .card>.rows>div{flex:1;align-items:center}
 .view .card>.rows>div:first-child{padding-top:9px}
 }
-/* 15.11.: Abschluss am Handy: mehr Luft zwischen Überschrift und Text */
+/* Abschluss am Handy: mehr Luft zwischen Überschrift und Text */
 @media (max-width:1099px){.end{gap:48px}}
 
-/* Verfahren-Skala (Export Nr. 112): je Verfahren eine Zeile mit Punkt auf gemeinsamer Skala, Kurs als senkrechte Linie, Komposit mit Doppelpunkt */
+/* Verfahren-Skala: je Verfahren eine Zeile mit Punkt auf gemeinsamer Skala, Kurs als senkrechte Linie, Komposit mit Doppelpunkt */
 .vs{display:flex;flex-direction:column;font-size:13px}
 .vs__r{display:grid;grid-template-columns:138px minmax(0,1fr) 76px 72px;column-gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--bd)}
 .vs__r:first-child{border-top:0;padding-top:0}
@@ -1147,7 +1147,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
 <script>
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.wtabs [role="tab"]'));
-  /* alle Ansichten liegen übereinander (feste Höhe), damit die Seite beim Wechsel nicht springt — Nr. 43 auch am Handy */
+  /* alle Ansichten liegen übereinander (feste Höhe), damit die Seite beim Wechsel nicht springt — auch am Handy */
   var cur=tabs[0];
   function sel(t,focus){
     tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));p.setAttribute('aria-hidden',String(!on));p.classList.toggle('is-on',on)});

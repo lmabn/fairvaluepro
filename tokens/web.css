@@ -7,7 +7,7 @@
  *   data-level="product"  Produktseite → ausgewogen  · Produkt verstehen
  *   (Tool)                tokens.css   → zurückhaltend · konzentriert arbeiten
  * Produktstimmung über data-product="fvp" | "pt" | "td" am <body>.
- * Grundhelligkeit (WEBSITE.md §1a, 04.11.2026): nur data-level="home" ist dunkel;
+ * Grundhelligkeit: nur data-level="home" ist dunkel;
  *   data-level="product" und data-level="sub" stehen auf hellem Grund.
  */
 
@@ -52,7 +52,7 @@
 .web-field .muted { color: var(--web-mood-muted); }
 
 
-/* ---------- Schaltflächen Website (WEBSITE.md §9) ----------
+/* ---------- Schaltflächen Website ----------
    Präfix gb- vermeidet Kollisionen mit Alt-Klassen (.btn, .btn-neon, .btn-outline).
    Dunkler Grund ist Standard und gilt ohne Attribut. Helle und farbige Abschnitte
    setzen data-ground="light" bzw. "color" auf den Abschnitt. Feste Hex-Werte,
@@ -97,7 +97,7 @@
 .gb-tile { position:relative; }
 .gb-tile .gb-link-arrow::after { content:""; position:absolute; inset:0; }
 
-/* ---------- Aufklappmenü Navigation (WEBSITE.md §3) ---------- */
+/* ---------- Aufklappmenü Navigation ---------- */
 .gb-nav-item { position:relative; display:flex; align-items:center; align-self:stretch; }
 .gb-nav-trigger { display:inline-flex; align-items:center; gap:6px; color:inherit; background:none; border:0; font:inherit; cursor:pointer; padding:0; }
 .gb-nav-trigger svg { width:10px; height:10px; transition:transform 120ms cubic-bezier(.2,0,0,1); }
@@ -110,8 +110,8 @@
 .gb-menu a[aria-current="page"]::before { content:""; width:6px; height:6px; border-radius:999px; background:var(--gb-product, #2EE59D); flex:none; }
 .gb-menu small { display:block; font-size:12px; color:#9A9FA7; font-weight:400; }
 
-/* ---------- Grundhelligkeit Unterseiten (WEBSITE.md §1a) ----------
-   Unterseiten: <body data-level="product"> bzw. <body data-level="sub">. Abschnitte: data-ground="light" (H) | "white" (W) | "color" (F) | "dark" (D). */
+/* ---------- Grundhelligkeit Unterseiten ----------
+   Unterseiten: <body data-level="product"> bzw. <body data-level="sub">. Abschnitte: data-ground="light" | "white" | "color" | "dark". */
 [data-level="product"], [data-level="sub"] { background: var(--web-light-bg); color: var(--web-light-ink); }
 [data-ground="light"] { background: var(--web-light-bg); color: var(--web-light-ink); }
 [data-ground="white"] { background: var(--web-light-white); color: var(--web-light-ink); border-top: 1px solid var(--web-light-line); }

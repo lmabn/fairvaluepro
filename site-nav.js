@@ -8,7 +8,7 @@
 
   function setOpen(o) {
     if (o) {
-      /* Zustand der Kopfzeile im Moment des Öffnens einfrieren (Ludmila 15.11.2026):
+      /* Zustand der Kopfzeile im Moment des Öffnens einfrieren:
          War die Nav dunkel, bleibt das Mobilmenü dunkel offen; war sie hell, hell. */
       ROOT.classList.toggle('gbn-open-dark', hdr.classList.contains('gbn--dark'));
     } else {
