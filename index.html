@@ -167,6 +167,7 @@ body.is-menu-open .nav .btn--p{background:#111317;color:#F7F8FA}
 .sub{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:14px}
 .sub b{font-size:20px;font-weight:500;letter-spacing:-.01em}
 .sub .m{font-size:12px;color:var(--mu)}
+.sub .eo-label{flex-basis:100%;order:-1;font-family:var(--mono);font-size:11px;line-height:1.4;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin:0}
 .badge{display:inline-flex;align-items:center;height:22px;padding:0 8px;border:1px solid;border-radius:2px;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .badge--neg{color:var(--neg);border-color:rgba(184,53,45,.8);background:var(--neg-soft)}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
@@ -786,11 +787,11 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
             <div class="ph__t"><span class="lab"><i class="dot" style="background:var(--fvp)"></i>Aktienanalyse &amp; Bewertung</span><b>Fair Value Pro</b></div>
             <div class="ph__act" aria-hidden="true"><span>✦ KI-Assistent</span><span>Meine Analysen</span><span class="p">Speichern</span></div>
           </div>
-          <div class="sub"><b>Muster Industrie AG</b><span class="m mono">Industrie · EUR · Stand 18.10.2026</span><span class="badge badge--neg">Stark überbewertet</span><span>Kurs liegt 47,4 % über dem Fairen Wert.</span></div>
+          <div class="sub"><b>Muster Industrie AG</b><span class="m mono">Industrie · EUR · Stand 18.10.2026</span><span class="eo-label">Einordnung nach deinen Annahmen</span><span class="badge badge--neg">Stark überbewertet</span><span>Kurs liegt 47,4 % über dem Fairen Wert.</span></div>
           <div class="tiles">
             <div class="tile"><span class="lab">Aktueller Börsenkurs</span><span class="v">211,60 €</span><span class="n">Marktkapitalisierung 105,80 Mrd €</span></div>
             <div class="tile"><span class="lab">Komposit Fairer Wert</span><span class="v">143,55 €</span><span class="n">50 % DCF · 25 % KGV · 25 % EV/EBITDA</span></div>
-            <div class="tile"><span class="lab">DCF Fairer Wert</span><span class="v">129,49 €</span><span class="n">Sicherheitsmarge −63,4&nbsp;% · Kurspotenzial −38,8&nbsp;%</span></div>
+            <div class="tile"><span class="lab">DCF Fairer Wert</span><span class="v">129,49 €</span><span class="n">Sicherheitsmarge −63,4&nbsp;% · Abstand zum Kurs −38,8&nbsp;%</span></div>
             <div class="tile d-only"><span class="lab">KGV</span><span class="v">19,3x</span><span class="n">Trailing (TTM)</span></div>
             <div class="tile"><span class="lab">Qualitätsnote</span><span class="v">A</span><span class="n">12 von 12 Kriterien erfüllt</span></div>
           </div>
@@ -811,7 +812,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
               <span class="lab">Szenarien — Was wenn?</span>
               <div class="scg"><div><span>Bär</span><b>92,75 €</b></div><div class="on"><span>Basis</span><b>129,49 €</b></div><div><span>Bulle</span><b>159,93 €</b></div></div>
               <div class="rows">
-                <div><span>Wahrscheinlichkeitsgewichtet</span><span>127,92 €</span></div>
+                <div><span>Gewichteter Wert</span><span>127,92 €</span></div>
                 <div class="d-only"><span>Stage-1 Wachstum</span><span>4,0 %</span></div>
                 <div class="d-only"><span>WACC</span><span>8,5 %</span></div>
                 <div class="d-only"><span>Terminal Wachstum</span><span>2,0 %</span></div>
@@ -934,7 +935,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
     <div class="tl3">
       <article class="tc tc--c tc--fvp">
         <div class="tc__top"><span class="lab"><i class="dot" style="background:var(--fvp)"></i>Fair Value Pro</span><span class="plan">GO · PRO · MAX</span></div>
-        <h3>Was ist die Aktie wirklich wert?</h3>
+        <h3>Welchen Wert ergibt deine Rechnung?</h3>
         <p><b>Berechne den Fairen Wert.</b></p>
         <div class="mini" aria-hidden="true"><div class="mini__h">Beispiel AG<span>Stand 02.10.2026</span></div><div class="mini__r"><span>Komposit Fairer Wert</span><b>142,80 €</b></div><div class="mini__r"><span>Kurs</span><b>118,40 €</b></div></div>
         <a class="lnk" href="fair-value-pro.html">Fair Value Pro ansehen <span aria-hidden="true">→</span></a>
@@ -948,7 +949,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
       </article>
       <article class="tc tc--c tc--td">
         <div class="tc__top"><span class="lab"><i class="dot" style="background:var(--td)"></i>Investment Planner</span><span class="plan"><b>MAX</b></span></div>
-        <h3>Was tust du als Nächstes?</h3>
+        <h3>Was planst du als Nächstes?</h3>
         <p><b>Triff fundierte Entscheidungen.</b></p>
         <div class="mini" aria-hidden="true"><div class="mini__h">Watchlist<span>1 in Kaufzone</span></div><div class="mini__r"><span>Beispiel AG</span><b>◆ Kaufzone erreicht</b></div><div class="mini__r"><span>Nordwerk SE · Abstand</span><b>−18,2 %</b></div></div>
         <a class="lnk" href="investment-planner.html">Investment Planner ansehen <span aria-hidden="true">→</span></a>
@@ -996,7 +997,7 @@ html:not(.gbn-open) #gbn.gbn--dark{background-image:linear-gradient(180deg,#070C
         <span class="lab"><i class="dot" style="background:var(--td)"></i>Investment Planner</span>
         <h3>Entscheide nach Regeln.<br>Und prüf dich selbst.</h3>
         <p>Vom Kandidaten bis zum Nachkauf. Im Screener filterst du Aktien, ETFs und Fonds. Im Planner beobachtest du Werte mit deinem Fairen Wert aus Fair Value Pro und legst deinen Einstiegsplan fest. Im Trade Journal hältst du fest, warum du kaufst, und siehst später, ob deine Gründe getragen haben.</p>
-        <ul class="ticks"><li>Screener: Aktien, ETFs und Fonds nach Land, Branche und Größe filtern</li><li>Einstiegsplan in Tranchen, ab deiner Kaufschwelle aus Fair Value Pro</li><li>Trade Journal: Begründung festhalten, KI-Hinweise auf mögliche Denkfehler, Rückblick</li><li>Rebalancing und Stresstest auf deinem echten Bestand</li></ul>
+        <ul class="ticks"><li>Screener: Aktien, ETFs und Fonds nach Land, Branche und Größe filtern</li><li>Einstiegsplan in Tranchen, mit deinen Auslösern und deinem Falsifikationsniveau</li><li>Trade Journal: Begründung festhalten, KI-Hinweise auf mögliche Denkfehler, Rückblick</li><li>Rebalancing und Stresstest auf deinem echten Bestand</li></ul>
         <a class="lnk" href="investment-planner.html">Investment Planner ansehen <span aria-hidden="true">→</span></a>
       </div>
       <div class="tool__ui" aria-hidden="true">

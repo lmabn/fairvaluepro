@@ -385,6 +385,7 @@ svg.viz{max-height:120px}
 [aria-label^="Portfolio Tracker, Übersicht"] .tbl th:nth-child(3),[aria-label^="Portfolio Tracker, Übersicht"] .tbl td:nth-child(3),
 [aria-label^="Portfolio Tracker, Übersicht"] .tbl th:nth-child(5),[aria-label^="Portfolio Tracker, Übersicht"] .tbl td:nth-child(5){display:none}
 [aria-label^="Portfolio Tracker, Übersicht"] .tbl td:last-child{white-space:normal}
+[aria-label^="Portfolio Tracker, Übersicht"] .tbl th.pt-eo{white-space:normal;min-width:139px}
 [aria-label^="Kauf-Historie"] .tbl:first-of-type th:nth-child(5),[aria-label^="Kauf-Historie"] .tbl:first-of-type td:nth-child(5),
 [aria-label^="Kauf-Historie"] .tbl:first-of-type th:nth-child(6),[aria-label^="Kauf-Historie"] .tbl:first-of-type td:nth-child(6){display:none}
 [aria-label^="Kauf-Historie"] .tbl td:nth-child(2),[aria-label^="Kauf-Historie"] .tbl td:last-child{white-space:normal}
@@ -448,7 +449,7 @@ svg.viz{max-height:120px}
           <div class="dep"><b>Hauptdepot</b><span class="num">51.978 €</span><span>TWR ▲ +9,2 % · IRR ▲ +9,6 % gesamt (9 Mt.) · 12 Snapshots, 3 im Jahr 2026</span></div>
           <div class="sum"><span class="gh">Positionen (5) · Snapshot 30.09.2026</span><span class="abtn">+ Position</span></div>
           <div class="scroll"><table class="tbl">
-            <thead><tr><th>Name</th><th class="r">Stück</th><th class="r">Kurs</th><th class="r">Marktwert</th><th class="r">G/V</th><th>Einordnung</th></tr></thead>
+            <thead><tr><th>Name</th><th class="r">Stück</th><th class="r">Kurs</th><th class="r">Marktwert</th><th class="r">G/V</th><th class="pt-eo">Einordnung nach deinen Annahmen</th></tr></thead>
             <tbody>
               <tr><td><b>Muster Industrie AG</b><span class="tk">MIA</span></td><td class="r num">48</td><td class="r num">211,60 €</td><td class="r num">10.157 €</td><td class="r num up">▲ +17,1 %</td><td><span class="eo"><span><span class="w dn">Stark überbewertet</span> · <span class="num">Bär 93&nbsp;€ – Bulle 160&nbsp;€</span></span><small>18.10.2026</small></span></td></tr>
               <tr><td><b>Nordwerk SE</b><span class="tk">NWK</span></td><td class="r num">35</td><td class="r num">301,40 €</td><td class="r num">10.549 €</td><td class="r num up">▲ +25,4 %</td><td><span class="eo"><span><span class="w dn">Überbewertet</span> · <span class="num">Bär 205&nbsp;€ – Bulle 305&nbsp;€</span></span><small><span class="warn">!</span> fällig · 14.03.2026</small></span></td></tr>
@@ -465,7 +466,7 @@ svg.viz{max-height:120px}
 <!-- 2 · Das Problem · W -->
 <section class="sec g-w" data-screen-label="02 Das Problem">
   <div class="wrap">
-    <div class="head"><div class="mono label">Das Problem</div><h2 class="h2" style="max-width:20ch">Die meisten Anleger wissen, was sie haben — aber nicht, ob es noch gut ist.</h2></div>
+    <div class="head"><div class="mono label">Das Problem</div><h2 class="h2" style="max-width:20ch">Die meisten Anleger wissen, was sie haben — aber nicht, wie es zu ihrem Fairen Wert steht.</h2></div>
     <div class="grid grid--2">
       <div class="card an an--cf"><p class="q" style="color:#111317">Meine Excel-Tabelle zeigt einen Verlust — aber es war nur eine Einzahlung.</p>
         <svg class="viz" viewBox="0 0 320 110" aria-hidden="true"><line x1="0" y1="100" x2="320" y2="100" stroke="#DEE1E6"></line><line x1="150" y1="8" x2="150" y2="100" stroke="#DEE1E6" stroke-dasharray="3 4"></line><text x="156" y="16" class="viz__t">Einzahlung</text>
@@ -483,7 +484,7 @@ svg.viz{max-height:120px}
       <div class="card an an--eo"><p class="q" style="color:#111317">Ich weiß nicht, ob meine Positionen gerade über- oder unterbewertet sind.</p>
         <div class="viz viz--row" aria-hidden="true"><div class="vr"><span><b>Muster Industrie AG</b><span class="tk">MIA</span></span><span class="num">10.157 €</span><span class="vr__eo"><span><span style="color:#B8352D;font-weight:500">Stark überbewertet</span> · <span class="num">Bär 93&nbsp;€ – Bulle 160&nbsp;€</span></span><small class="num">18.10.2026</small></span></div>
           <div class="vr"><span><b>Nordwerk SE</b><span class="tk">NWK</span></span><span class="num">10.549 €</span><span class="vr__eo"><span><span style="color:#B8352D;font-weight:500">Überbewertet</span> · <span class="num">Bär 205&nbsp;€ – Bulle 305&nbsp;€</span></span><small class="num">14.03.2026</small></span></div></div>
-        <p>Je Position steht die Einordnung aus deiner Bewertung in Fair Value Pro, mit fairer Zone „Bär – Bulle“ und Datum.</p><details class="more"><summary><span>Mehr erfahren</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg></summary><p>Die Einordnung — stark unterbewertet · unterbewertet · fair bewertet · überbewertet · stark überbewertet — steht als Wort in Farbe, die faire Zone in der Währung deiner Analyse. Sonderfälle („Außerhalb des Modellbereichs“, „Nicht beurteilbar“) mit Grund im ⓘ.</p></details></div>
+        <p>Je Position steht die „Einordnung nach deinen Annahmen“ aus deiner Bewertung in Fair Value Pro, mit fairer Zone „Bär – Bulle“ und Datum.</p><details class="more"><summary><span>Mehr erfahren</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg></summary><p>Die Einordnung — stark unterbewertet · unterbewertet · fair bewertet · überbewertet · stark überbewertet — steht als Wort in Farbe, die faire Zone in der Währung deiner Analyse. Sonderfälle („Außerhalb des Modellbereichs“, „Nicht beurteilbar“) mit Grund im ⓘ.</p></details></div>
       <div class="card an an--yr"><p class="q" style="color:#111317">Wie war meine Rendite in den letzten fünf Jahren wirklich?</p>
         <div class="viz viz--yrs" aria-hidden="true">
           <div class="yr"><span><b>▾</b> 2022</span><span class="num">TWR ▼ −11,4 %</span><i class="neg" style="--w:28%"></i></div>
